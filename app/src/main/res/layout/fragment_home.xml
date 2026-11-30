@@ -1,0 +1,49 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="#F3F3F3">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+        <!--  ===================== HEADER =====================  -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="MyPC Viewer" android:textSize="28sp" android:textStyle="bold" android:textColor="#1B1B1F"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:layout_marginBottom="16dp" android:text="Scan the MyPC QR Code" android:textSize="14sp" android:textColor="#8A8D93"/>
+        <!--  ===================== SCAN BUTTON =====================  -->
+        <Button android:id="@+id/scanButton" android:layout_width="match_parent" android:layout_height="52dp" android:text="Scan QR Code" android:textSize="16sp" android:textStyle="bold" android:textColor="#FFFFFF" android:backgroundTint="#2F6FED" android:layout_marginBottom="8dp"/>
+        <!--  Status message (e.g. "QR Code scanned successfully!")  -->
+        <TextView android:id="@+id/statusText" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="" android:textSize="13sp" android:textColor="#5B5D63" android:layout_marginBottom="16dp" android:gravity="center"/>
+        <!--  ===================== INFO CARDS =====================  -->
+        <LinearLayout style="@style/InfoCard">
+            <TextView style="@style/InfoCardTitle" android:text="COMPUTER NAME"/>
+            <TextView android:id="@+id/computerNameValue" style="@style/InfoCardValue" android:text="Not detected"/>
+        </LinearLayout>
+        <LinearLayout style="@style/InfoCard">
+            <TextView style="@style/InfoCardTitle" android:text="PROCESSOR"/>
+            <TextView android:id="@+id/cpuValue" style="@style/InfoCardValue" android:text="Not detected"/>
+            <TextView android:id="@+id/cpuCoresValue" style="@style/InfoCardSubValue" android:text=""/>
+        </LinearLayout>
+        <LinearLayout style="@style/InfoCard">
+            <TextView style="@style/InfoCardTitle" android:text="GRAPHICS"/>
+            <TextView android:id="@+id/gpuValue" style="@style/InfoCardValue" android:text="Not detected"/>
+        </LinearLayout>
+        <LinearLayout style="@style/InfoCard">
+            <TextView style="@style/InfoCardTitle" android:text="MOTHERBOARD"/>
+            <TextView android:id="@+id/motherboardValue" style="@style/InfoCardValue" android:text="Not detected"/>
+        </LinearLayout>
+        <LinearLayout style="@style/InfoCard">
+            <TextView style="@style/InfoCardTitle" android:text="MEMORY"/>
+            <TextView android:id="@+id/ramValue" style="@style/InfoCardValue" android:text="Not detected"/>
+        </LinearLayout>
+        <LinearLayout style="@style/InfoCard">
+            <TextView style="@style/InfoCardTitle" android:text="STORAGE"/>
+            <TextView android:id="@+id/storageValue" style="@style/InfoCardValue" android:text="Not detected"/>
+        </LinearLayout>
+        <LinearLayout style="@style/InfoCard">
+            <TextView style="@style/InfoCardTitle" android:text="WINDOWS VERSION"/>
+            <TextView android:id="@+id/windowsValue" style="@style/InfoCardValue" android:text="Not detected"/>
+        </LinearLayout>
+        <LinearLayout style="@style/InfoCard">
+            <TextView style="@style/InfoCardTitle" android:text="BIOS"/>
+            <TextView android:id="@+id/biosValue" style="@style/InfoCardValue" android:text="Not detected"/>
+        </LinearLayout>
+        <LinearLayout style="@style/InfoCard">
+            <TextView style="@style/InfoCardTitle" android:text="PCI EXPRESS"/>
+            <TextView android:id="@+id/pcieValue" style="@style/InfoCardValue" android:text="Not detected"/>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,39 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="#F3F3F3">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="About" android:textSize="28sp" android:textStyle="bold" android:textColor="#1B1B1F" android:layout_marginBottom="16dp"/>
+        <!--  App info card  -->
+        <LinearLayout style="@style/InfoCard">
+            <TextView style="@style/InfoCardTitle" android:text="APP"/>
+            <TextView style="@style/InfoCardValue" android:text="MyPC Viewer"/>
+            <TextView style="@style/InfoCardSubValue" android:text="Scan your MyPC QR Code to view hardware details, learn about your PC, and find quick fixes for common problems."/>
+            <TextView style="@style/InfoCardSubValue" android:textStyle="bold" android:textColor="#1B1B1F" android:layout_marginTop="6dp" android:text="Version 1.9"/>
+        </LinearLayout>
+        <!--  Update history card - always visible, no toggle needed since
+                     the whole screen is already dedicated to this content.  -->
+        <LinearLayout style="@style/InfoCard">
+            <TextView style="@style/InfoCardTitle" android:text="UPDATE HISTORY" android:layout_marginBottom="6dp"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Version 1.9" android:textStyle="bold" android:textSize="13sp" android:textColor="#1B1B1F"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="- Sidebar PC name improvements and Reset scan button added, and portrait QR scanning fix." android:textSize="12sp" android:textColor="#5B5D63" android:layout_marginBottom="8dp"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Version 1.8" android:textStyle="bold" android:textSize="13sp" android:textColor="#1B1B1F"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="- Replaced Settings with an About screen (app info + update history)" android:textSize="12sp" android:textColor="#5B5D63" android:layout_marginBottom="8dp"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Version 1.7" android:textStyle="bold" android:textSize="13sp" android:textColor="#1B1B1F"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="- Redesigned side menu: added header with the last scanned PC's name, grouped navigation items" android:textSize="12sp" android:textColor="#5B5D63" android:layout_marginBottom="8dp"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Version 1.6" android:textStyle="bold" android:textSize="13sp" android:textColor="#1B1B1F"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="- Basic Problems screen redesigned: 6 categories with common issues and step-by-step fixes" android:textSize="12sp" android:textColor="#5B5D63" android:layout_marginBottom="8dp"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Version 1.5" android:textStyle="bold" android:textSize="13sp" android:textColor="#1B1B1F"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="- Tips screen redesigned: Care, Performance and Maintenance categories with detailed tip Bottom Sheets" android:textSize="12sp" android:textColor="#5B5D63" android:layout_marginBottom="8dp"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Version 1.4" android:textStyle="bold" android:textSize="13sp" android:textColor="#1B1B1F"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="- Learn screen redesigned: expandable categories with articles" android:textSize="12sp" android:textColor="#5B5D63" android:layout_marginBottom="8dp"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Version 1.3" android:textStyle="bold" android:textSize="13sp" android:textColor="#1B1B1F"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="- Added side navigation menu (Home, Learn, Tips, Basic Problems)" android:textSize="12sp" android:textColor="#5B5D63" android:layout_marginBottom="8dp"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Version 1.2" android:textStyle="bold" android:textSize="13sp" android:textColor="#1B1B1F"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="- Added the app logo" android:textSize="12sp" android:textColor="#5B5D63"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="- Improved QR Code scanning" android:textSize="12sp" android:textColor="#5B5D63"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="- Added RAM type and speed (MHz)" android:textSize="12sp" android:textColor="#5B5D63" android:layout_marginBottom="8dp"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Version 1.1" android:textStyle="bold" android:textSize="13sp" android:textColor="#1B1B1F"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="- Functional QR Code reader" android:textSize="12sp" android:textColor="#5B5D63" android:layout_marginBottom="8dp"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Version 1.0" android:textStyle="bold" android:textSize="13sp" android:textColor="#1B1B1F"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="- Beta version: interface only" android:textSize="12sp" android:textColor="#5B5D63"/>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,6 @@
+<!--
+    Template for ONE tappable problem row (e.g. "Black Screen on Startup").
+    Tapping it opens the shared Bottom Sheet (ProblemBottomSheetFragment)
+    with this problem's full details.
+ -->
+<TextView xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/problemRowTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingTop="10dp" android:paddingBottom="10dp" android:background="?attr/selectableItemBackground" android:clickable="true" android:focusable="true" android:textSize="14sp" android:textColor="#1B1B1F" android:text="Problem title"/>

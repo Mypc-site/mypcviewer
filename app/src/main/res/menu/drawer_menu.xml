@@ -1,0 +1,20 @@
+<!--
+    NavigationView automatically draws a divider line between different
+    <group> blocks, so splitting the pages and the About item into two
+    groups like this gives us the visual separation for free, with no
+    extra code.
+ -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:id="@+id/group_pages">
+        <item android:id="@+id/nav_home" android:title="Home"/>
+        <item android:id="@+id/nav_learn" android:title="Learn"/>
+        <item android:id="@+id/nav_tips" android:title="Tips"/>
+        <item android:id="@+id/nav_basic_problems" android:title="Basic Problems"/>
+    </group>
+    <group android:id="@+id/group_about">
+        <item android:id="@+id/nav_about" android:title="About"/>
+    </group>
+    <group android:id="@+id/group_reset">
+        <item android:id="@+id/nav_reset_scan" android:title="Reset scan" android:icon="@drawable/ic_reset_scan"/>
+    </group>
+</menu>

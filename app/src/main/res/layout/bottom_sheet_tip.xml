@@ -1,0 +1,22 @@
+<!--
+    This is the ONE Bottom Sheet layout used for every tip in the app.
+    TipBottomSheetFragment.kt fills in these TextViews with whichever
+    Tip was tapped - no new layout is ever created for a new tip.
+ -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/bg_bottom_sheet">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="24dp">
+        <!--  Small drag handle - purely visual, a common Bottom Sheet convention.  -->
+        <View android:layout_width="40dp" android:layout_height="4dp" android:layout_gravity="center_horizontal" android:layout_marginBottom="16dp" android:background="#E4E4E4"/>
+        <TextView android:id="@+id/tipTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="20sp" android:textStyle="bold" android:textColor="#1B1B1F" android:text="Tip title" android:layout_marginBottom="16dp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="WHY IS THIS USEFUL?" android:textSize="11sp" android:textStyle="bold" android:textColor="#8A8D93" android:layout_marginBottom="4dp"/>
+        <TextView android:id="@+id/tipWhyUseful" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="14sp" android:textColor="#1B1B1F" android:text="Why useful text" android:layout_marginBottom="16dp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="HOW TO DO IT" android:textSize="11sp" android:textStyle="bold" android:textColor="#8A8D93" android:layout_marginBottom="4dp"/>
+        <!--  Numbered steps are added here at runtime, one per step
+                     (see TipBottomSheetFragment.kt).  -->
+        <LinearLayout android:id="@+id/tipHowToContainer" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginBottom="16dp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="IMPORTANT" android:textSize="11sp" android:textStyle="bold" android:textColor="#8A8D93" android:layout_marginBottom="4dp"/>
+        <TextView android:id="@+id/tipImportant" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="14sp" android:textColor="#1B1B1F" android:text="Important text" android:layout_marginBottom="16dp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="EXTRA TIP" android:textSize="11sp" android:textStyle="bold" android:textColor="#8A8D93" android:layout_marginBottom="4dp"/>
+        <TextView android:id="@+id/tipExtraTip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="14sp" android:textColor="#1B1B1F" android:text="Extra tip text" android:layout_marginBottom="8dp"/>
+    </LinearLayout>
+</ScrollView>

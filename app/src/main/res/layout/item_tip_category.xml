@@ -1,0 +1,16 @@
+<!--
+    Template for ONE category card on the Tips screen (e.g. "Care").
+    TipsFragment.kt inflates one copy of this file per category found
+    in TipsContent.kt, so this file itself never needs to change when
+    categories are added or removed.
+ -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" style="@style/InfoCard">
+    <!--  The tappable row: category name + expand/collapse arrow.  -->
+    <LinearLayout android:id="@+id/tipCategoryHeader" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:background="?attr/selectableItemBackground" android:clickable="true" android:focusable="true">
+        <TextView android:id="@+id/tipCategoryTitle" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" style="@style/InfoCardValue" android:text="Category"/>
+        <ImageView android:id="@+id/tipCategoryChevron" android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/ic_chevron_down"/>
+    </LinearLayout>
+    <!--  This category's tips are added here at runtime by TipsFragment.kt,
+             hidden until the header above is tapped.  -->
+    <LinearLayout android:id="@+id/tipsContainer" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginTop="4dp" android:visibility="gone"/>
+</LinearLayout>

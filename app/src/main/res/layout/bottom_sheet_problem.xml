@@ -1,0 +1,25 @@
+<!--
+    This is the ONE Bottom Sheet layout used for every problem in the app.
+    ProblemBottomSheetFragment.kt fills in these TextViews with whichever
+    Problem was tapped - no new layout is ever created for a new problem.
+
+    This mirrors the same visual structure as the Tips screen's Bottom
+    Sheet, reusing the existing bg_bottom_sheet.xml background drawable.
+ -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/bg_bottom_sheet">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="24dp">
+        <!--  Small drag handle - purely visual, a common Bottom Sheet convention.  -->
+        <View android:layout_width="40dp" android:layout_height="4dp" android:layout_gravity="center_horizontal" android:layout_marginBottom="16dp" android:background="#E4E4E4"/>
+        <TextView android:id="@+id/problemTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="20sp" android:textStyle="bold" android:textColor="#1B1B1F" android:text="Problem title" android:layout_marginBottom="16dp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="WHAT'S HAPPENING" android:textSize="11sp" android:textStyle="bold" android:textColor="#8A8D93" android:layout_marginBottom="4dp"/>
+        <TextView android:id="@+id/problemWhatsHappening" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="14sp" android:textColor="#1B1B1F" android:text="Explanation text" android:layout_marginBottom="16dp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="HOW TO FIX IT" android:textSize="11sp" android:textStyle="bold" android:textColor="#8A8D93" android:layout_marginBottom="4dp"/>
+        <!--  Numbered steps are added here at runtime, one per step
+                     (see ProblemBottomSheetFragment.kt).  -->
+        <LinearLayout android:id="@+id/problemHowToFixContainer" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginBottom="16dp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="IMPORTANT" android:textSize="11sp" android:textStyle="bold" android:textColor="#8A8D93" android:layout_marginBottom="4dp"/>
+        <TextView android:id="@+id/problemImportant" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="14sp" android:textColor="#1B1B1F" android:text="Important text" android:layout_marginBottom="16dp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="WHEN TO SEEK HELP" android:textSize="11sp" android:textStyle="bold" android:textColor="#8A8D93" android:layout_marginBottom="4dp"/>
+        <TextView android:id="@+id/problemWhenToSeekHelp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="14sp" android:textColor="#1B1B1F" android:text="When to seek help text" android:layout_marginBottom="8dp"/>
+    </LinearLayout>
+</ScrollView>

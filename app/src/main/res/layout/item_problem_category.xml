@@ -1,0 +1,17 @@
+<!--
+    Template for ONE category card on the Basic Problems screen
+    (e.g. "Screen & Display"). BasicProblemsFragment.kt inflates one
+    copy of this file per category found in BasicProblemsContent.kt,
+    so this file itself never needs to change when categories are
+    added or removed.
+ -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" style="@style/InfoCard">
+    <!--  The tappable row: category name + expand/collapse arrow.  -->
+    <LinearLayout android:id="@+id/problemCategoryHeader" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:background="?attr/selectableItemBackground" android:clickable="true" android:focusable="true">
+        <TextView android:id="@+id/problemCategoryTitle" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" style="@style/InfoCardValue" android:text="Category"/>
+        <ImageView android:id="@+id/problemCategoryChevron" android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/ic_chevron_down"/>
+    </LinearLayout>
+    <!--  This category's problems are added here at runtime by
+             BasicProblemsFragment.kt, hidden until the header above is tapped.  -->
+    <LinearLayout android:id="@+id/problemsContainer" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginTop="4dp" android:visibility="gone"/>
+</LinearLayout>

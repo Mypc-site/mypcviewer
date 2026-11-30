@@ -1,0 +1,11 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="#F3F3F3">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Learn" android:textSize="28sp" android:textStyle="bold" android:textColor="#1B1B1F" android:layout_marginBottom="4dp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Tap a category to see its articles" android:textSize="14sp" android:textColor="#8A8D93" android:layout_marginBottom="16dp"/>
+        <!--  Category cards are added here at runtime by LearnFragment.kt,
+                     one per entry in LearnContent.kt. This container stays empty
+                     in the layout file itself, no matter how many categories or
+                     articles exist.  -->
+        <LinearLayout android:id="@+id/categoriesContainer" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical"/>
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,6 @@
+<!--
+    Template for ONE tappable tip row (e.g. "Disable Startup Apps").
+    Tapping it opens the shared Bottom Sheet (TipBottomSheetFragment)
+    with this tip's full content.
+ -->
+<TextView xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/tipRowTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingTop="10dp" android:paddingBottom="10dp" android:background="?attr/selectableItemBackground" android:clickable="true" android:focusable="true" android:textSize="14sp" android:textColor="#1B1B1F" android:text="Tip title"/>
